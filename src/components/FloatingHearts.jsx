@@ -18,8 +18,8 @@ const FloatingHearts = () => {
   const hearts = Array.from({ length: 15 }, (_, i) => ({
     id: i,
     size: Math.random() * 30 + 35,
-    duration: Math.random() * 10 + 15,
-    delay: Math.random() * 5,
+    duration: Math.random() * 4 + 6,
+    delay: Math.random() * 3,
     x: Math.random() * 100,
     opacity: Math.random() * 0.3 + 0.7,
   }));
